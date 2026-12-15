@@ -138,8 +138,11 @@ function Navbar({ darkMode, toggleDarkMode }) {
             </IconButton>
             </Tooltip>
             
-            <MobileMenuButton onClick={handleMenuClick}>
-              <MenuIcon sx={{ fontSize: "2rem" }} />
+            <MobileMenuButton
+              onClick={handleMenuClick}
+              aria-label="Open navigation menu"
+            >
+              <MenuIcon sx={{ fontSize: "2rem", color: "#ffffff" }} />
             </MobileMenuButton>
             </Toolbar>
 
